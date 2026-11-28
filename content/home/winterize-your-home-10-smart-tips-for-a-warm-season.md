@@ -123,3 +123,7 @@ Winterizing isn’t glamorous. It’s crawling around in a crawlspace with a hea
 I’ve seen neighbors lose entire basements because they didn’t disconnect a garden hose. I’ve seen heating bills double because someone skipped the attic air sealing. Don’t be that person.
 
 Take a Saturday. Do the work. Your future self—shivering in a cold house at 3 AM—will thank you.
+
+## Related Reading
+
+- [How to Safely Dispose of Old Batteries at Home](https://pengjiangwen.github.io/home/how-to-safely-dispose-of-old-batteries-at-home/)
